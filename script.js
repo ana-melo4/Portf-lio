@@ -26,7 +26,14 @@ const subjectsData = {
 
                 }
             ],
-            3: []
+            3: [
+                {
+                    title: "Atividade - Ciclo Trigonométrico",
+                    desc: "A atividade teve como objetivo unir teoria e prática sobre os ciclos trigonométricos por meio de uma maquete e um jogo didático. Gostei bastante do projeto, pois foi uma experiência dinâmica e divertida, que envolveu criatividade e trabalho em equipe, tornando o aprendizado mais interessante.",
+                    skills: "C2 -Reconhecer e utilizar a linguagem algébrica e suas representações como a linguagem das ciências, necessária para expressar a relação entre grandezas e criar modelos descritivos permitindo conexões da matemática, com em fenômenos, sistemas naturais e tecnológicos. H 5- Ler e interpretar diferentes linguagens e representações envolvendo variações de grandezas. H 16- Compreender e construir modelos que correspondem a fenômenos periódicos.",
+                    link: "https://www.canva.com/design/DAHbK46vvGw/syUFrKExvUZ45glmD2Zq-A/view?embed"
+                }
+            ]
         }
     },
     linguagens: {
@@ -67,7 +74,20 @@ const subjectsData = {
                 },
 
             ],
-            3: []
+            3: [
+                {
+                    title: "Atividade - Redação",
+                    desc: "A atividade teve como objetivo desenvolver a argumentação e a reflexão sobre os desafios da leitura crítica em meio ao excesso de informações. Achei o tema muito atual e importante, pois nos faz pensar sobre como o consumo rápido de conteúdos na internet pode dificultar a interpretação e a formação de opiniões próprias.",
+                    skills: "C4 - Produzir textos orais e escritos, utilizando-os como meio de acesso e permanência no mundo do trabalho, respondendo aos diferentes propósitos da comunicação. H22 - Produzir textos técnicos de acordo com uma estrutura estabelecida.",
+                    link: "https://docs.google.com/document/d/1qKK3V4AUwoEOWhlvxhG1iiN8PZa5BjmOTrSm--rWDOc/edit?usp=sharing"
+                },
+                {
+                    title: "Atividade - Narrativas hiperlinks - Secos e Molhados",
+                    desc: "A atividade teve como objetivo interpretar as músicas e o contexto histórico dos Secos & Molhados por meio da criação de um site interativo. Gostei bastante da proposta por fugir do tradicional, unindo música, história e tecnologia de forma criativa e dinâmica.",
+                    skills: "C3 - Articular aspectos das identidades em textos e manifestações artísticas e culturais, considerando as práticas sociais e as linguagens utilizadas.  H15 - Produzir trabalhos individuais e coletivos, explorando materiais e técnicas ligados ao universo das composições artísticas e de práticas corporais.",
+                    link: "https://floresnoasfalto.netlify.app/"
+                }
+            ]
         }
     },
     humanas: {
@@ -113,7 +133,26 @@ const subjectsData = {
                     link: "https://canva.link/83ucdo0da4cvvgy"
                 },
             ],
-            3: []
+
+            3: [
+                {
+                    title: "Atividade - Brasil dos anos de 1950",
+                    desc: "A atividade teve como objetivo compreender as transformações do Brasil na década de 1950 por meio de pesquisas e de uma apresentação visual. Gostei bastante do trabalho, pois pesquisar sobre os presidentes, a cultura e o cotidiano da época tornou o aprendizado mais criativo, leve e interessante.",
+                    skills: "h36, h39, h40",
+                    link: "https://canva.link/0y8ihr1nlh7r9b6"
+                },
+                {
+                    title: "Atividade - República liberal",
+                    desc: "A atividade teve como objetivo compreender a República Liberal (1945-1964) por meio de pesquisas e de uma tabela comparativa sobre os presidentes do período. Gostei da proposta, pois comparar os governos e seus pontos positivos e negativos facilitou o entendimento das mudanças políticas e sociais da época.",
+                    link: "https://docs.google.com/document/d/1kgz4ekOM1ZboOfedMb9vu47YVzo-RqgrkuR8FynUYGY/edit?usp=sharing"
+                },
+                {
+                    title: "Atividade - Guerra Fria",
+                    desc: "A atividade teve como objetivo compreender os conflitos e as disputas da Guerra Fria entre EUA e URSS por meio de uma apresentação visual no Canva. Gostei bastante da proposta, pois utilizar imagens, gráficos e mapas tornou a pesquisa mais dinâmica e facilitou o entendimento dos impactos desse período no mundo.",
+                    skills: "c5, h28, h30, h32, c6, h39",
+                    link: "https://canva.link/lwn1tqqltxy1iqb"
+                }
+            ]
         }
     },
     natureza: {
@@ -159,7 +198,26 @@ const subjectsData = {
                     link: "https://canva.link/2epnppbv27ok6bs"
                 },
             ],
-            3: []
+            3: [
+                {
+                    title: "Atividade - CICLOS BIOGEOQUÍMICOS",
+                    desc: "A atividade teve como objetivo analisar os impactos do uso excessivo de fertilizantes nos ciclos biogeoquímicos, suas consequências ambientais e possíveis soluções. Gostei bastante do trabalho, pois estudar casos reais tornou o aprendizado mais prático e ajudou a compreender melhor o tema.",
+                    skills: "C1- Compreender as ciências naturais e as tecnologias como construções humanas associadas à cultura dos povos e suas visões de mundo. H4- Identificar, em textos, diagramas, gráficos, imagens e tabelas, informações relevantes para compreender um fenômeno ou conceito relacionado às Ciências da Natureza. C2 –Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica. H11- Empregar procedimentos e práticas de observação, levantamento de hipótese, experimentação, coleta de dados e conclusões para resolução de problemas relacionados às Ciências da Natureza. C5 –Determinar as características das tecnologias associadas às Ciências da Natureza aplicadas em diferentes serviços ou contextos. H24- Descrever as propriedades físicas, químicas e/ou biológicas dos materiais relacionando-os às finalidades as quais que se destinam.",
+                    link: "https://www.canva.com/design/DAHcZD8fPUA/3WczQR_00KbJbfP0jDOPPA/view?utm_content=DAHcZD8fPUA&utm_campaign=designshare&utm_medium=link&utm_source=viewer"
+                },
+                {
+                    title: "Atividade - INFOGRÁFICO - MAGNETISMO NO MUNDO REAL",
+                    desc: "A atividade teve como objetivo compreender as aplicações do magnetismo em tecnologias do cotidiano por meio de pesquisas e da criação de um infográfico. Gostei da proposta, pois relacionar a teoria a um dispositivo real tornou o aprendizado mais prático e interessante.",
+                    skills: "C5 - Determinar as características das tecnologias associadas às Ciências da Natureza aplicadas em diferentes serviços ou contextos produtivos: indústria, manufatura, agricultura, agroindústria, extrativismo. H26 - Utilizar manuais para conhecer os processos de instalação e operação de diferentes equipamentos. H27 - Executar testes de controle para a comparação de serviços, materiais e produtos, utilizando parâmetros como custo e eficiência, empregabilidade, efeito colateral, riscos e benefícios. H28 - Reconhecer e utilizar nomenclatura e códigos científicos e tecnológicos para caracterizar materiais, substâncias e processos.",
+                    link: "https://www.canva.com/design/DAHcZu2hHfE/d-lLwUhoDhygXSEE3-DKEw/view?utm_content=DAHcZu2hHfE&utm_campaign=designshare&utm_medium=link&utm_source=viewer"
+                },
+                {
+                    title: "Atividade - EBOOK - ÓLEOS ESSENCIAIS  - vídeo + e-book",
+                    desc: "A atividade teve como objetivo pesquisar as propriedades e aplicações dos óleos essenciais por meio da criação de um e-book. Gostei bastante da proposta, pois tornou a pesquisa mais criativa e facilitou a compreensão de seus benefícios e usos no cotidiano.",
+                    skills: "C5 - Determinar as características das tecnologias associadas às Ciências da Natureza aplicadas em diferentes serviços ou contextos produtivos: indústria, manufatura, agricultura, agroindústria, extrativismo. H12 – Relacionar informações para construir modelos em Ciência e Tecnologia. H24 – Descrever propriedades físicas, químicas e/ou biológicas dos materiais, relacionando-as às suas finalidades. H25 – Identificar matérias-primas e etapas de transformação, descrevendo processos físicos, químicos e/ou biológicos.",
+                    link: "https://canva.link/0y6p7fiaps5latl"
+                }
+            ]
         }
     },
     tecnico: {
@@ -198,23 +256,28 @@ const subjectsData = {
                     skills: "Competências & Habilidades: Leitura de Entradas Digitais & Debounce por Software, Lógica de Alternância de Estado (Toggle Flip-Flop), Controle Reativo em Sistemas Embarcados.",
                     link: "https://www.youtube.com/shorts/KcOSBOOBPlU"
                 },
+
             ],
-            3: []
+            3: [
+                {
+                    title: "Atividade - Hackathon Mundo SENAI",
+                    desc: "A atividade teve como objetivo desenvolver ideias criativas que aproximassem o público jovem de marcas ligadas à tecnologia e inovação. Gostei bastante da proposta, pois trabalhar em equipe ajudou a entender os interesses dos jovens e como transformá-los em soluções atrativas.",
+                    link: "https://www.canva.com/design/DAHaKEZB-sM/4Tsr8FBugKjunuEJ-9yzvQ/view?utm_content=DAHaKEZB-sM&utm_campaign=designshare&utm_medium=link&utm_source=viewer"
+                }
+            ]
         }
     },
     ra: {
         title: "RA",
         trimesters: {
-            1: [
+            3: [
                 {
-                    title: "Atividade em Andamento",
-                    desc: "Em andamento...",
-                    skills: "",
-                    link: "#"
+                    title: "RA MTM - Números complexos",
+                    desc: "A atividade teve como objetivo recuperar a nota da habilidade que foi perdida, teve também como intuito explicar e demontrar na prática os números complexos",
+                    skills: "C1 - Aprimorar o conhecimento sobre  números e operações  para resolver problemas  em múltiplos contextos (cotidianos,  sociais, mundo do trabalho, ciências, tecnologia e de outras áreas de conhecimento) que envolvam medições,  cálculos, porcentagens e  estimativas. H4 - Representar e operar com números complexos em suas formas algébrica,  geométrica e trigonométrica para resolver problemas em múltiplos contextos, tal  como corrente alternada.",
+                    link: "https://canva.link/8u7e9meak0wy461"
                 }
             ],
-            2: [],
-            3: []
         }
     }
 };
